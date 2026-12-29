@@ -3,22 +3,27 @@ import { useEffect, useRef, useState } from "react";
 export const PERFIL = {
   nombre: "Jorge Hernández",
   rol: "Desarrollador web full stack",
-intro: "Soy desarrollador web con formación en diseño y desarrollo de aplicaciones web y móviles. Me especializo en la creación de soluciones digitales utilizando tecnologías como JavaScript, React, Node.js, PHP y MySQL.\n\nMe interesa la innovación tecnológica, la inteligencia artificial y el desarrollo de herramientas que permitan resolver problemas reales y mejorar procesos.\n\nMe gusta aprender, explorar nuevas tecnologías y transformar ideas en proyectos funcionales, combinando creatividad, lógica y desarrollo de software.",
+  intro:
+    "Soy desarrollador web con formación en diseño y desarrollo de aplicaciones web y móviles. Me especializo en la creación de soluciones digitales utilizando tecnologías como JavaScript, React, Node.js, PHP y MySQL.\n\nMe interesa la innovación tecnológica, la inteligencia artificial y el desarrollo de herramientas que permitan resolver problemas reales y mejorar procesos.\n\nMe gusta aprender, explorar nuevas tecnologías y transformar ideas en proyectos funcionales, combinando creatividad, lógica y desarrollo de software.",
   sobreMi:
     "Soy programador y me gusta resolver problemas reales de negocios pequeños y medianos: desde una página que genere clientes hasta un sistema interno que ahorre horas de trabajo.",
   whatsapp: "+50488551413", // código de país + número, sin + ni espacios
   mensaje: "Hola, vi tu portafolio y me gustaría hablar de un proyecto.",
   email: "soyjorgito@proton.me",
   github: "https://github.com/soyjorgito",
-//   linkedin: "https://linkedin.com/in/tuusuario",
+  //   linkedin: "https://linkedin.com/in/tuusuario",
 };
 
 export const HABILIDADES = [
-  "React", "JavaScript", "PHP", "CSS",
-  "Node.js", "PostgreSQL", "Git", "APIs REST",
+  "React",
+  "JavaScript",
+  "PHP",
+  "CSS",
+  "Node.js",
+  "PostgreSQL",
+  "Git",
+  "APIs REST",
 ];
-
-
 
 export const PROYECTOS = [
   {
@@ -35,7 +40,7 @@ export const PROYECTOS = [
       "Página web donde se muestra servicios, sistema apartado de citas",
     stack: ["React", , "Node.js", "CSS"],
     color: "bg-sky-600",
-    url: "https://soyjorgito.github.io/clinica-dental-web/",
+    url: "https://soyjorgito.github.io/web-clinicadental/",
   },
 ];
 
@@ -107,10 +112,6 @@ export const ESTILOS = `
 html { scroll-behavior: smooth; }
 `;
 
-
-
 /* ─────────────────────────────────────────── */
 
 export const waLink = `https://wa.me/${PERFIL.whatsapp}?text=${encodeURIComponent(PERFIL.mensaje)}`;
-
-
