@@ -1,117 +1,125 @@
-import { useEffect, useRef, useState } from "react";
-
 export const PERFIL = {
-  nombre: "Jorge Hernández",
-  rol: "Desarrollador web full stack",
+  nombre: "Berajot Web",
+  rol: "Desarrollador freelance · Software, infraestructura e IA",
+  titulo: "Tecnología a la medida de tu empresa, con trato directo.",
   intro:
-    "Soy desarrollador web con formación en diseño y desarrollo de aplicaciones web y móviles. Me especializo en la creación de soluciones digitales utilizando tecnologías como JavaScript, React, Node.js, PHP y MySQL.\n\nMe interesa la innovación tecnológica, la inteligencia artificial y el desarrollo de herramientas que permitan resolver problemas reales y mejorar procesos.\n\nMe gusta aprender, explorar nuevas tecnologías y transformar ideas en proyectos funcionales, combinando creatividad, lógica y desarrollo de software.",
+    "Soy desarrollador independiente. Creo páginas, sistemas de gestión, aplicaciones y automatizaciones para negocios que quieren trabajar con más orden y menos tareas repetidas.",
   sobreMi:
-    "Soy programador y me gusta resolver problemas reales de negocios pequeños y medianos: desde una página que genere clientes hasta un sistema interno que ahorre horas de trabajo.",
-  whatsapp: "+50488551413", // código de país + número, sin + ni espacios
-  mensaje: "Hola, vi tu portafolio y me gustaría hablar de un proyecto.",
-  email: "soyjorgito@proton.me",
-  github: "https://github.com/soyjorgito",
-  //   linkedin: "https://linkedin.com/in/tuusuario",
+    "Berajot Web no es una gran agencia: soy yo. Hablas con la misma persona que analiza, desarrolla y da soporte a tu proyecto, sin intermediarios. Tomo proyectos con alcance claro para cumplir bien con cada uno.",
+  email: "berajotweb@proton.me",
 };
 
-export const HABILIDADES = [
-  "React",
-  "JavaScript",
-  "PHP",
-  "CSS",
-  "Node.js",
-  "PostgreSQL",
-  "Git",
-  "APIs REST",
+export const SERVICIOS = [
+  {
+    titulo: "Desarrollo de páginas",
+    texto: "Sitios y landing pages rápidos, adaptados al móvil.",
+    necesidad: "Que me encuentren",
+  },
+  {
+    titulo: "Sistemas empresariales",
+    texto: "Inventario, compras, ventas y gestión interna.",
+    necesidad: "Ordenar mi operación",
+  },
+  {
+    titulo: "Hosting y mantenimiento",
+    texto: "Publicación, dominios, SSL, respaldos y actualizaciones.",
+    necesidad: "Mantener mi web al día",
+  },
+  {
+    titulo: "Automatizaciones",
+    texto: "Procesos repetitivos resueltos con integraciones e IA.",
+    necesidad: "Ahorrar tiempo",
+  },
+  {
+    titulo: "Aplicaciones móviles",
+    texto: "Apps Android conectadas a tus datos.",
+    necesidad: "Tener mi app",
+  },
+  {
+    titulo: "Consultoría tecnológica",
+    texto: "Te ayudo a decidir qué construir, y qué no, antes de invertir.",
+    necesidad: "Saber por dónde empezar",
+  },
 ];
+
+export const ENFOQUE = [
+  [
+    "Primero el problema",
+    "Entiendo cómo trabaja tu negocio antes de proponer una herramienta.",
+  ],
+  [
+    "Alcance por escrito",
+    "Acordamos entregas, plazos y costo antes de empezar.",
+  ],
+  ["Avances visibles", "Revisas el proyecto por etapas y corregimos a tiempo."],
+  [
+    "Soporte después",
+    "Entrego documentado y puedo encargarme del mantenimiento.",
+  ],
+];
+
+export const HABILIDADES = {
+  Frontend: ["React", "JavaScript", "HTML5", "CSS3", "Diseño responsivo"],
+  Backend: ["Node.js", "PHP", "APIs REST", "Autenticación JWT"],
+  "Bases de datos": ["PostgreSQL", "MySQL"],
+  "Infraestructura, hosting y servidores": [
+    "Linux",
+    "Hosting",
+    "Servidores",
+    "Apache",
+    "Nginx",
+    "DNS",
+    "SSL / HTTPS",
+    "Despliegue",
+  ],
+  "Aplicaciones móviles Android": ["Desarrollo Android", "Integración de APIs"],
+  "Inteligencia artificial": [
+    "Ollama",
+    "Modelos LLM",
+    "Ingeniería de prompts",
+    "Integración de IA",
+    "Automatización con IA",
+  ],
+  Herramientas: ["Git", "GitHub", "Visual Studio Code"],
+};
 
 export const PROYECTOS = [
   {
     titulo: "NDBRestoration",
     descripcion:
-      "Lading Page, muestra servicios y envia correos, con formulario de contacto y galería de imágenes. Redes sociales y QR",
+      "Landing page con servicios, galería, formulario de contacto por correo, redes sociales y código QR.",
     stack: ["React", "Node.js", "CSS"],
-    color: "bg-sky-600",
     url: "https://ndbrestoration.com/",
   },
   {
-    titulo: "Web Clínica Dental",
+    titulo: "Web para clínica dental",
     descripcion:
-      "Página web donde se muestra servicios, sistema apartado de citas",
-    stack: ["React", , "Node.js", "CSS"],
-    color: "bg-sky-600",
-    url: "https://soyjorgito.github.io/web-clinicadental/",
+      "Sitio que presenta los servicios de la clínica e incluye un sistema para apartar citas.",
+    stack: ["React", "Node.js", "CSS"],
+    url: "https://berajotweb.github.io/web-clinicadental/",
   },
 ];
 
-/*________________________________________________*/
-
-export const ESTILOS = `
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap');
-
-.p-root {
-  --bg: #f6f7f9; --ink: #0f172a; --soft: #566074; --line: #e2e5ec;
-  --card: #ffffff; --accent: #3b5bdb; --dot: rgba(15,23,42,.16);
-  --glow: rgba(59,91,219,.14);
-  font-family: 'Inter', system-ui, sans-serif;
-  background: var(--bg); color: var(--ink);
-  transition: background-color .35s ease, color .35s ease;
-}
-.p-root[data-tema="oscuro"] {
-  --bg: #0b0f17; --ink: #e8ecf4; --soft: #98a2b5; --line: #1e2635;
-  --card: #121826; --accent: #8ba0ff; --dot: rgba(232,236,244,.16);
-  --glow: rgba(139,160,255,.16);
-}
-.p-display { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.02em; }
-.p-bg-card { background: var(--card); }
-.p-text-soft { color: var(--soft); }
-.p-text-accent { color: var(--accent); }
-.p-border { border-color: var(--line); }
-.p-bg-accent { background: var(--accent); }
-.p-dot { background: var(--line); }
-
-/* Fondo: puntos + foco de luz que sigue al cursor */
-.p-grid {
-  position: fixed; inset: 0; z-index: 0; pointer-events: none;
-  background-image: radial-gradient(var(--dot) 1px, transparent 1px);
-  background-size: 26px 26px;
-  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 20%, transparent 75%);
-  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 20%, transparent 75%);
-}
-.p-spot {
-  position: fixed; inset: 0; z-index: 0; pointer-events: none;
-  background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 20%), var(--glow), transparent 65%);
-}
-
-/* Menú: subrayado que crece desde la izquierda */
-.p-nav a { position: relative; padding: 4px 0; color: var(--soft); transition: color .25s ease; }
-.p-nav a::after {
-  content: ""; position: absolute; left: 0; bottom: -2px; height: 2px; width: 100%;
-  background: var(--accent); transform: scaleX(0); transform-origin: left;
-  transition: transform .3s ease;
-}
-.p-nav a:hover, .p-nav a:focus-visible { color: var(--ink); }
-.p-nav a:hover::after, .p-nav a:focus-visible::after { transform: scaleX(1); }
-
-/* Botones y enlaces de contacto */
-.p-lift { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease, background-color .25s ease; }
-.p-lift:hover { transform: translateY(-2px); }
-.p-outline { border: 1px solid var(--line); background: var(--card); }
-.p-outline:hover { border-color: var(--accent); box-shadow: 0 6px 18px -8px var(--accent); }
-
-/* Slider: la maqueta se inclina al pasar el mouse */
-.p-mock { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
-.p-slide:hover .p-mock { transform: perspective(900px) rotateY(-7deg) rotateX(4deg) translateY(-4px); }
-.p-slide-in { transition: opacity .6s ease, transform .6s ease; }
-
-@media (prefers-reduced-motion: reduce) {
-  .p-root *, .p-root *::before, .p-root *::after { transition: none !important; }
-  .p-slide:hover .p-mock { transform: none; }
-  html { scroll-behavior: auto; }
-}
-html { scroll-behavior: smooth; }
-`;
-
-/* ─────────────────────────────────────────── */
-
-export const waLink = `https://wa.me/${PERFIL.whatsapp}?text=${encodeURIComponent(PERFIL.mensaje)}`;
+// Cambia "#" por tus enlaces cuando los tengas
+export const REDES = [
+  {
+    nombre: "Facebook",
+    href: "#",
+    d: "M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z",
+  },
+  {
+    nombre: "Instagram",
+    href: "#",
+    d: "M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm5 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm5.5-1.500v.010",
+  },
+  {
+    nombre: "LinkedIn",
+    href: "#",
+    d: "M5 9v11M5 4v.010M10 20V9m0 5c0-6 9-7 9 0v6",
+  },
+  {
+    nombre: "GitHub",
+    href: "#",
+    d: "M9 19c-4 1.500-4-2-6-2m12 5v-4c0-1 0-2-1-2 3 0 6-2 6-6a5 5 0 0 0-1-3c0-1 0-2 0-3 0 0-1 0-4 2a12 12 0 0 0-6 0C6 4 5 4 5 4c0 1 0 2 0 3a5 5 0 0 0-1 3c0 4 3 6 6 6-1 0-1 1-1 2v4",
+  },
+];
