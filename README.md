@@ -1,5 +1,3 @@
-# berajotweb.github.io
-
 # BerajotWeb
 
 > Desarrollador independiente enfocado en tecnología e inteligencia artificial.
