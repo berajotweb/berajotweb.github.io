@@ -15,7 +15,7 @@ export default function Footer({ tema }) {
         <div className="flex flex-col items-center md:items-start">
           <img
             src={`./logo-${tema}.png`}
-            alt="Berajot Web, soluciones digitales inteligentes"
+            alt="BerajotWeb, soluciones digitales inteligentes"
             className="w-48"
           />
           <p className="soft mt-4 max-w-xs text-sm">
