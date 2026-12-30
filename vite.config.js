@@ -30,7 +30,7 @@ export default defineConfig({
   base: "/",
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
-    //apply: "serve",
+    apply: "serve",
   },
   plugins: [seo(), react(), tailwindcss()],
 });
