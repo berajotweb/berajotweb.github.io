@@ -3,7 +3,7 @@ import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
 
 // Cambia aquí el dominio (sin "/" al final): actualiza metas, sitemap y robots 
-const SITIO = "https://soyjorgito.github.io";
+const SITIO = "https://berajotweb.github.io";
 
 const seo = () => ({
   name: "seo",
