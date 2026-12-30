@@ -1,7 +1,7 @@
 # BerajotWeb
 
 > Desarrollador independiente enfocado en tecnología e inteligencia artificial.
-> Construyo, exploro y comparto lo que hago en abierto.
+> Construyo, exploro.
 
 BerajotWeb es mi proyecto personal como desarrollador: un espacio donde
 programo, pruebo tecnologías y documento lo que voy aprendiendo. Sin
