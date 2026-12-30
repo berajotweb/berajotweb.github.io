@@ -17,3 +17,4 @@ equipos, sin jerarquías, sin ruido. Solo código y trabajo propio.
   frameworks que vale la pena probar
 - **Desarrollo web moderno** — React, Javascript, Vite, Node
 - **Aprendizaje abierto** — lo que construyo y lo que aprendo, publicado.
+prueba
