@@ -9,7 +9,6 @@ export const PERFIL = {
   email: "berajotweb@proton.me",
 };
 
-//
 export const SERVICIOS = [
   {
     titulo: "Desarrollo de páginas",
