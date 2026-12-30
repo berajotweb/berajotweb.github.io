@@ -1,0 +1,5 @@
+export const SOL = "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500 19 19M5 19l1.500-1.500M17.500 6.500 19 5";
+export const LUNA = "M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z";
+
+export const ANTERIOR = "m15 18-6-6 6-6";
+export const SIGUIENTE = "m9 18 6-6-6-6";

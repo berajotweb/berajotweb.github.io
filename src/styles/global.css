@@ -1,0 +1,211 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f7faf9;
+  --ink: #081a2e;
+  --soft: #475b6b;
+  --line: #d5e4e2;
+  --card: #ffffff;
+  --accent: #007a6e;
+  --on: #ffffff;
+  --sol: #12c9b0;
+  color-scheme: light;
+}
+:root[data-tema="oscuro"] {
+  --bg: #081320;
+  --ink: #eef7f8;
+  --soft: #9fb4c2;
+  --line: #1c3348;
+  --card: #0d1c2e;
+  --accent: #14f1d0;
+  --on: #04201f;
+  --sol: #22c8ff;
+  color-scheme: dark;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Instrument Sans", system-ui, sans-serif;
+  line-height: 1.65;
+  transition:
+    background-color 0.35s,
+    color 0.35s;
+}
+
+@layer components {
+  .display {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+  .soft {
+    color: var(--soft);
+  }
+  .accent {
+    color: var(--accent);
+  }
+  .line {
+    border-color: var(--line);
+  }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--line);
+  }
+  .barra {
+    background: color-mix(in srgb, var(--bg) 85%, transparent);
+  }
+  .pie {
+    background: var(--card);
+    position: relative;
+  }
+  main {
+    position: relative;
+  }
+  .btn,
+  .btn-linea,
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    cursor: pointer;
+    transition:
+      transform 0.25s,
+      box-shadow 0.25s,
+      background-color 0.25s,
+      border-color 0.25s;
+  }
+  .btn {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on);
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+  }
+  .btn-linea {
+    background: var(--card);
+    padding: 0.6rem 1.1rem;
+    font-weight: 600;
+  }
+  .chip {
+    padding: 0.4rem 0.9rem;
+    font-size: 0.875rem;
+  }
+  .chip[aria-pressed="true"] {
+    background: var(--sol);
+    border-color: var(--sol);
+    color: #04201f;
+    font-weight: 600;
+  }
+  .btn:hover,
+  .btn-linea:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px -12px var(--accent);
+    border-color: var(--accent);
+  }
+  .chip:hover {
+    border-color: var(--accent);
+  }
+  .enlace:hover {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+  }
+  .fila {
+    transition:
+      padding 0.25s,
+      border-color 0.25s;
+  }
+  .fila:hover {
+    padding-left: 0.75rem;
+    border-color: var(--accent);
+  }
+  .aparece {
+    animation: aparece 0.4s ease both;
+  }
+  .fondo {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(
+        480px circle at var(--mx, 70%) var(--my, 20%),
+        color-mix(in srgb, var(--accent) 18%, transparent),
+        transparent 70%
+      ),
+      radial-gradient(
+        600px circle at 100% 100%,
+        color-mix(in srgb, var(--sol) 12%, transparent),
+        transparent 70%
+      );
+  }
+}
+@keyframes aparece {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+:focus-visible {
+  outline: 3px solid var(--sol);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+@layer components {
+  .flecha {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--accent);
+    box-shadow: 0 8px 24px -8px rgb(0 0 0 / 0.45);
+    cursor: pointer;
+    transition:
+      transform 0.2s,
+      background-color 0.2s,
+      color 0.2s;
+  }
+  .flecha:hover {
+    background: var(--accent);
+    color: var(--on);
+    transform: scale(1.1);
+  }
+  .progreso {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+    transform-origin: left;
+  }
+  .progreso.corre {
+    animation: llenar linear both;
+  }
+}
+@keyframes llenar {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@layer components {
+  .portada {
+    background: linear-gradient(140deg, #081320, #0d4a4f);
+    color: #eef7f8;
+  }
+}
