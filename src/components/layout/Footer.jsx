@@ -41,10 +41,10 @@ export default function Footer({ tema }) {
           <ul className="mt-4 flex flex-wrap justify-center gap-3">
             {REDES.map((r) => (
               <li key={r.nombre}>
-                <a href={r.href} aria-label={r.nombre} className="btn-linea !p-3">
+                <a href={r.href} aria-label={r.nombre} target='_blank' className="btn-linea !p-3">
                   <Icono d={r.d} />
                 </a>
-              </li>
+              </li> 
             ))}
           </ul>
           <a className="enlace soft mt-4 break-all text-sm" href={`mailto:${PERFIL.email}`}>
